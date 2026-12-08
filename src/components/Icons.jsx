@@ -1,0 +1,31 @@
+const P = {
+  live: <><rect x="3" y="6" width="18" height="13" rx="3" /><path d="M10 10l5 2.5-5 2.5z" fill="currentColor" /></>,
+  paper: <><rect x="5" y="3" width="14" height="18" rx="2" /><path d="M8 8h8M8 12h8M8 16h5" /></>,
+  help: <><circle cx="12" cy="12" r="9" /><path d="M9.5 9.5a2.5 2.5 0 115 0c0 1.7-2.5 2-2.5 4M12 17v.5" /></>,
+  badge: <><circle cx="12" cy="9" r="6" /><path d="M8.5 14L7 21l5-3 5 3-1.5-7" /></>,
+  cross: <path d="M10 4h4v6h6v4h-6v6h-4v-6H4v-4h6z" />,
+  atom: <><ellipse cx="12" cy="12" rx="10" ry="4" /><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)" /><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)" /><circle cx="12" cy="12" r="1.6" fill="currentColor" /></>,
+  pencil: <><path d="M4 20l1-5L16 4l4 4L9 19z" /><path d="M14 6l4 4" /></>,
+  cap: <><path d="M2 9l10-5 10 5-10 5z" /><path d="M6 11.5V16c3 2.5 9 2.5 12 0v-4.5" /></>,
+  book: <><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2z" /><path d="M4 19V5M9 7h6" /></>,
+  solutions: <><rect x="4" y="3" width="16" height="18" rx="2" /><path d="M8 9l2 2 4-4M8 16h8" /></>,
+  notes: <><path d="M6 3h9l4 4v14H6z" /><path d="M14 3v5h5M9 13h6M9 17h6" /></>,
+  play: <path d="M8 5v14l11-7z" fill="currentColor" />,
+  check: <path d="M5 12.5l4 4 10-10" />,
+  pin: <><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.800 12 21 12 21z" /><circle cx="12" cy="9.5" r="2.5" /></>,
+  phone: <path d="M5 4h4l2 5-2.500 1.500a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" />,
+  clock: <><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></>,
+  target: <><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="5" /><circle cx="12" cy="12" r="1.500" fill="currentColor" /></>,
+  chart: <path d="M4 20h17M7 20v-9M12 20V5M17 20v-6" />,
+  eye: <><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z" /><circle cx="12" cy="12" r="3" /></>,
+  flag: <path d="M5 21V4M5 4h12l-2 4 2 4H5" />,
+  heart: <path d="M12 20s-8-5-8-11a4.500 4.500 0 018-2.500A4.500 4.500 0 0120 9c0 6-8 11-8 11z" />,
+  star: <path d="M12 3l2.800 5.700 6.200.9-4.500 4.400 1 6.200L12 17.200l-5.500 3 1-6.200L3 9.600l6.200-.9z" />,
+  news: <><rect x="3" y="4" width="14" height="16" rx="2" /><path d="M17 8h4v10a2 2 0 01-2 2M7 8h6M7 12h6M7 16h4" /></>,
+  refresh: <path d="M20 12a8 8 0 11-2.300-5.700M20 4v5h-5" />,
+  users: <><circle cx="9" cy="8" r="3.500" /><path d="M2 20c.5-4 3.500-6 7-6s6.500 2 7 6" /><circle cx="17" cy="9" r="2.500" /><path d="M17 14c3 0 4.500 1.500 5 5" /></>,
+  user: <><circle cx="12" cy="8" r="4" /><path d="M4 21c1-5 4-7 8-7s7 2 8 7" /></>,
+};
+export default function Icon({ name, size = 28 }) {
+  return <svg viewBox="0 0 24 24" width={size} height={size} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{P[name]}</svg>;
+}

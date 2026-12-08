@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      const base = '/My-Academy/';
+      const path = location.pathname.startsWith(base) ? location.pathname.slice(base.length) : '';
+      location.replace(`${base}?p=${encodeURIComponent(path)}&q=${encodeURIComponent(location.search)}&h=${encodeURIComponent(location.hash)}`);
+    </script>
+  </head>
+  <body></body>
+</html>
