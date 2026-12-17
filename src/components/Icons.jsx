@@ -24,6 +24,18 @@ const P = {
   news: <><rect x="3" y="4" width="14" height="16" rx="2" /><path d="M17 8h4v10a2 2 0 01-2 2M7 8h6M7 12h6M7 16h4" /></>,
   refresh: <path d="M20 12a8 8 0 11-2.300-5.700M20 4v5h-5" />,
   users: <><circle cx="9" cy="8" r="3.500" /><path d="M2 20c.5-4 3.500-6 7-6s6.500 2 7 6" /><circle cx="17" cy="9" r="2.500" /><path d="M17 14c3 0 4.500 1.500 5 5" /></>,
+  calendar: <><rect x="3" y="5" width="18" height="16" rx="2" /><path d="M3 10h18M8 3v4M16 3v4" /></>,
+  download: <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />,
+  plus: <path d="M12 5v14M5 12h14" />,
+  trash: <path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13" />,
+  search: <><circle cx="11" cy="11" r="7" /><path d="M20 20l-4-4" /></>,
+  bell: <path d="M6 16v-5a6 6 0 0112 0v5l2 2H4zM10 21h4" />,
+  wallet: <><rect x="3" y="6" width="18" height="14" rx="3" /><path d="M3 10h18M16 15h2" /></>,
+  logout: <path d="M10 4H5v16h5M15 8l4 4-4 4M9 12h10" />,
+  grid: <><rect x="4" y="4" width="7" height="7" rx="1.500" /><rect x="13" y="4" width="7" height="7" rx="1.500" /><rect x="4" y="13" width="7" height="7" rx="1.500" /><rect x="13" y="13" width="7" height="7" rx="1.500" /></>,
+  mail: <><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 7l9 6 9-6" /></>,
+  clipboard: <><rect x="6" y="4" width="12" height="17" rx="2" /><path d="M9 4h6v3H9zM9 12h6M9 16h4" /></>,
+  megaphone: <path d="M3 11v3l12 5V6L3 11zM15 9a4 4 0 010 6M6 14l1 6h3l-1-4" />,
   user: <><circle cx="12" cy="8" r="4" /><path d="M4 21c1-5 4-7 8-7s7 2 8 7" /></>,
 };
 export default function Icon({ name, size = 28 }) {

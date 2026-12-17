@@ -1,5 +1,5 @@
 export const slug = (s) => s.toLowerCase().replace(/\s+/g, '-');
-export const CATS = [['jee', 'IIT-JEE'], ['neet', 'NEET'], ['foundation', 'Foundation (Classes 8 to 10)'], ['boards', 'Board preparation']];
+export const CATS = [['jee', 'IIT-JEE'], ['foundation', 'Foundation (Classes 8 to 10)'], ['boards', 'Board preparation']];
 // Fee split into instalments; the last one takes the rounding difference so the total is exact.
 export function schedule(plan) {
   let left = plan.fee;

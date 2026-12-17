@@ -1,6 +1,8 @@
 import { useEffect } from 'react';
 import { Routes, Route, Link, useLocation } from 'react-router-dom';
 import Navbar from './components/Navbar.jsx';
+import AnnounceBar from './components/AnnounceBar.jsx';
+import FloatingContact from './components/FloatingContact.jsx';
 import Footer from './components/Footer.jsx';
 import { Protected } from './components/Ui.jsx';
 import { Home } from './pages/Home.jsx';
@@ -20,9 +22,11 @@ import Admin from './pages/Admin.jsx';
 
 export default function App() {
   const { pathname } = useLocation();
+  const panel = /^\/(portal|admin)/.test(pathname);
   useEffect(() => { window.scrollTo(0, 0); }, [pathname]);
   return (
     <>
+      {!panel && <AnnounceBar />}
       <Navbar />
       <main key={pathname}>
         <Routes>
@@ -40,10 +44,11 @@ export default function App() {
           <Route path="/free-resources" element={<FreeResources />} />
           <Route path="/login" element={<Login />} />
           <Route path="/portal/*" element={<Protected role="student"><Portal /></Protected>} />
-          <Route path="/admin" element={<Protected role="admin"><Admin /></Protected>} />
+          <Route path="/admin/*" element={<Protected role="admin"><Admin /></Protected>} />
           <Route path="*" element={<section className="wrap page"><h1>Page not found</h1><Link to="/">Go to the home page</Link></section>} />
         </Routes>
       </main>
+      {!panel && <FloatingContact />}
       <Footer />
     </>
   );

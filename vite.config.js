@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
-export default defineConfig({
+export default defineConfig(({ command }) => ({
+  base: command === 'build' ? '/My-Academy/' : '/',
   plugins: [react()],
-  base: process.env.GITHUB_ACTIONS ? '/My-Academy/' : '/',
   server: { port: 3000 },
-});
+}));

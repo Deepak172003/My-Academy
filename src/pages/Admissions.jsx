@@ -30,7 +30,7 @@ function Process() {
       </div>
       <div className="grid three">
         <Info title="Documents needed" items={['Latest marksheet', 'ID proof of the student', 'Recent passport-size photograph', 'Scholarship test roll number, if any']} />
-        <Info title="Who can join" items={['Foundation: Classes 8 to 10', 'JEE and NEET: Class 11, Class 12 and droppers', 'Boards: Class 10 and Class 12']} />
+        <Info title="Who can join" items={['Foundation: Classes 8 to 10', 'IIT-JEE: Class 11, Class 12 and droppers', 'Boards: Class 10 and Class 12']} />
         <Info title="Good to know" items={['Seats are limited in every batch', 'Your seat is confirmed after the first payment', 'Pay in instalments if you prefer']} />
       </div>
     </>

@@ -8,8 +8,8 @@ const cat = (c) => `/courses?category=${c}`;
 // Main link columns
 const main = [
   ['Company', [['About us', '/about'], ['Contact us', '/contact'], ['Careers', '/about'], ['Updates', '/news'], ['Account deletion', '/account-deletion']]],
-  ['Popular exams', [['IIT JEE', cat('jee')], ['NEET', cat('neet')], ['Pre Foundation', cat('foundation')], ['School boards', cat('boards')]]],
-  ['Quick links', [['Admissions', '/admissions'], ['Scholarship test', '/admissions'], ['Results', '/results'], ['Test series', '/courses'], ['Free resources', '/free-resources'], ['Student login', '/login']]],
+  ['Popular programs', [['IIT JEE', cat('jee')], ['Pre Foundation', cat('foundation')], ['School boards', cat('boards')]]],
+  ['Quick links', [['Admissions', '/admissions'], ['Scholarship test', '/admissions'], ['Results', '/results'], ['Test series', '/courses'], ['Free resources', '/free-resources'], ['Login', '/login']]],
 ];
 
 export const LEGAL = [['Terms of Use', '/legal/terms'], ['Privacy Policy', '/legal/privacy'], ['Payment Terms', '/legal/payment-terms'], ['Refund & Cancellation', '/legal/refund-cancellation'], ['Disclaimer', '/legal/disclaimer'], ['Public Notice', '/legal/public-notice']];

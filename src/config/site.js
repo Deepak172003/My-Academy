@@ -2,6 +2,7 @@
 export const site = {
   name: 'MyAcademy',
   tagline: 'Learn · Practice · Achieve',
+  whatsapp: '+91 00000 00000',
   phone: '+91 00000 00000',
   email: 'info@myacademy.example',
   hours: 'Mon–Sat, 9:00 AM to 6:00 PM',

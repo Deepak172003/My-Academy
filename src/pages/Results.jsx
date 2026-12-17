@@ -11,7 +11,7 @@ import Reveal from '../components/Reveal.jsx';
 import { CountUp, Coverflow, Tabs, Avatar } from '../components/HomeSections.jsx';
 
 const SECTIONS = [['rankers', 'Top rankers'], ['analysis', 'Results analysis'], ['stories', 'Success stories']];
-const COLORS = ['#b31720', '#15161a', '#e0485a', '#9a9ca6'];
+const COLORS = ['#b31720', '#15161a', '#e0485a'];
 
 function Head({ title, text }) { return <div className="secHead"><div><h2>{title}</h2><p className="muted">{text}</p></div></div>; }
 
@@ -22,18 +22,17 @@ function Bars({ data }) {
     <div className="hrow" key={d.label}><span>{d.label}</span><div className="hbar"><i style={{ '--w': `${(d.value / max) * 100}%` }} /></div><b>{d.value.toLocaleString('en-IN')}</b></div>))}</div>;
 }
 function Columns({ data }) {
-  const max = Math.max(...data.flatMap((d) => [d.jee, d.neet]));
+  const max = Math.max(...data.map((d) => d.jee));
   return (
     <div>
       <div className="cols">{data.map((d) => (
         <div className="colGrp" key={d.year}>
           <div className="colPair">
             <div className="colBox"><em>{d.jee}</em><i className="c1" style={{ '--h': `${(d.jee / max) * 100}%` }} /></div>
-            <div className="colBox"><em>{d.neet}</em><i className="c2" style={{ '--h': `${(d.neet / max) * 100}%` }} /></div>
           </div>
           <span>{d.year}</span>
         </div>))}</div>
-      <p className="legend inline"><span><i style={{ background: COLORS[0] }} />IIT-JEE</span><span><i style={{ background: COLORS[1] }} />NEET</span></p>
+      <p className="legend inline"><span><i style={{ background: COLORS[0] }} />IIT-JEE</span></p>
     </div>
   );
 }
@@ -58,7 +57,7 @@ function Analysis({ a }) {
       <div className="grid tiles">{a.stats.map((x) => <div key={x.label} className={`tile ${x.theme}`}><b><CountUp value={x.value} /></b><span>{x.label}</span></div>)}</div>
       <div className="grid chartGrid">
         <div className="card chart"><h3>Selections by exam</h3><p className="muted">Number of students, last five years</p><Bars data={a.byExam} /></div>
-        <div className="card chart"><h3>Year-wise selections</h3><p className="muted">IIT-JEE and NEET, year by year</p><Columns data={a.byYear} /></div>
+        <div className="card chart"><h3>Year-wise IIT-JEE selections</h3><p className="muted">Selections by year</p><Columns data={a.byYear} /></div>
         <div className="card chart"><h3>Where our students are placed</h3><p className="muted">All selections, last five years</p><Donut data={a.placement} /></div>
       </div>
     </Reveal>

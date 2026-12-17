@@ -12,7 +12,7 @@ For the best quality, replace them with the original logo files: a PNG with tran
 PLACEHOLDER PHOTOS: the pictures in exams/, banners/ (bg-2.jpg, student-1.png), student.jpg and centre.jpg were made from sample photos.
 Several of them are watermarked iStock previews. They are for development only. Buy the licensed versions
 (or use the institute's own photos) before the website goes live.
-exams/<name>.jpg     Exam card photos, 16:10, at least 960 x 600 px (neet, jee, foundation, boards)
+exams/<name>.jpg     Exam card photos, 16:10, at least 960 x 600 px (jee, foundation, boards)
 centre.jpg           Photo of the Bokaro centre: 1200 x 800 px or larger
 
 UPDATE: the photos in exams/, banners/ and student.jpg now come from the institute's own image set (no watermark).
