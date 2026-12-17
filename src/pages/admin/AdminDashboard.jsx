@@ -12,7 +12,7 @@ function MiniBars({ title, unit, data }) {
   const max = Math.max(...data.map((d) => d.v));
   return (
     <div className="card chart"><h3>{title}</h3>
-      <div className="mini">{data.map((d) => <div key={d.m} className="miniCol"><em>{d.v}{unit}</em><i style={{ '--h': `${(d.v / max) * 100}%` }} /><span>{d.m}</span></div>)}</div></div>
+      <div className="miniChart">{data.map((d) => <div key={d.m} className="miniCol"><em>{d.v}{unit}</em><i style={{ '--h': `${(d.v / max) * 100}%` }} /><span>{d.m}</span></div>)}</div></div>
   );
 }
 
