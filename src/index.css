@@ -122,7 +122,7 @@ main{animation:fade .45s ease}
 .bubble{position:absolute;margin:0;background:#fff;border-radius:12px;padding:8px 14px;font-size:14px;box-shadow:0 6px 18px #b3172022;max-width:230px;text-align:left;animation:floaty 6s ease-in-out infinite}
 .bubble.b1{right:36%;top:0}.bubble.b2{background:#15151a;color:#fff;left:46%;top:140px;animation-delay:-2s}
 .statsGrid>div{display:flex;flex-direction:column;align-items:center;gap:2px}.sIcon{width:54px;height:54px;border-radius:15px;background:#fbe8ea;color:var(--brand);display:grid;place-items:center;margin-bottom:6px}
-.cats{grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
+.cats{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
 .cats .cat{flex-direction:row;align-items:center;justify-content:space-between;gap:16px;min-height:200px;padding:24px;overflow:hidden}
 .catText{display:flex;flex-direction:column;gap:10px;align-items:flex-start;z-index:1}.catText h3,.catText p{margin:0}.catText .btn{margin-top:auto}
 .catIcon{flex:none;width:130px;height:130px;border-radius:50% 0 0 50%;display:grid;place-items:center;margin-right:-24px}
@@ -159,8 +159,8 @@ main{animation:fade .45s ease}
 }
 @media(prefers-reduced-motion:reduce){.ring,.bubble,.skel i{animation:none!important}}
 /* layout fixes */
-.cats{grid-template-columns:repeat(2,1fr)}.band .grid{grid-template-columns:repeat(3,1fr)}.pill{align-self:flex-start}
-@media(max-width:1024px){.cats{grid-template-columns:1fr}.cats>.examCard:last-child:nth-child(odd){grid-column:auto;width:100%}}
+.band .grid{grid-template-columns:repeat(3,1fr)}.pill{align-self:flex-start}
+@media(max-width:1024px){.cats{grid-template-columns:1fr}}
 /* logo */
 .brand{display:flex;align-items:center;padding:0!important}.logoImg{height:54px;width:auto;display:block}
 .fBrand{display:inline-block}.fLogo{height:56px;width:auto;display:block;background:#fff;border-radius:12px;padding:8px 14px}
@@ -190,7 +190,6 @@ main{animation:fade .45s ease}
 /* exam cards with photos */
 .examCard{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s;animation:examCardIn .65s cubic-bezier(.2,.7,.2,1) backwards}
 .examCard:nth-child(2){animation-delay:.12s}.examCard:nth-child(3){animation-delay:.24s}
-.cats>.examCard:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc((100% - 16px)/2)}
 @keyframes examCardIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
 .examCard:hover{transform:translateY(-6px);box-shadow:0 18px 36px #b3172026}
 .exImg{position:relative;aspect-ratio:16/9;overflow:hidden;background:linear-gradient(135deg,#fbe3e5,#f6f6f8)}
@@ -312,7 +311,6 @@ main{animation:fade .45s ease}
 
 /* study resources */
 .resGrid{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
-.resGrid>.resCard:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc((100% - 22px)/2)}
 .resCard{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .3s,box-shadow .3s}
 .resCard:hover{transform:translateY(-8px);box-shadow:0 22px 44px rgba(0,0,0,.16)}
 .rcHead{position:relative;height:130px;display:flex;align-items:center;gap:14px;padding:0 24px;color:#fff;overflow:hidden}
@@ -628,7 +626,10 @@ input,select,textarea,button{max-width:100%;}
   .mapCard{padding:16px;}
   .fCols{grid-template-columns:repeat(2,minmax(0,1fr));}
   .resGrid{grid-template-columns:minmax(0,1fr);}
-  .resGrid>.resCard:last-child:nth-child(odd){grid-column:auto;justify-self:stretch;width:100%;}
+}
+@media(min-width:601px) and (max-width:1024px){
+  .resGrid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .resGrid>.resCard:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc((100% - 22px)/2);}
 }
 @media(max-width:420px){
   body{font-size:16px;}
